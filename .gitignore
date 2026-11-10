@@ -25,3 +25,4 @@ runs/
 dist/
 build/
 *.egg-info/
+*.tsp
